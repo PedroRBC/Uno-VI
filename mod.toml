@@ -1,0 +1,6 @@
+name = "Uno com Escada"
+version = "0.1.0"
+author = "PengVIn (Uno model by ViktorKav)"
+description = "Every Dinka Blista '85 becomes a white Fiat Uno Mille with a ladder on the roof, with working doors, hood and tailgate."
+library = "libuno_com_escada.so"
+enabled = false

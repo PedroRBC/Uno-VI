@@ -1,0 +1,11 @@
+Uno com Escada: vehicle model notice
+
+The Fiat Uno Mille EP with roof rack, aluminium ladder and straps in uno.pack is built from
+https://github.com/viktorkav/uno-com-escada
+
+Required Notice: Copyright (c) 2026 ViktorKav (https://github.com/viktorkav/uno-com-escada)
+License: PolyForm Noncommercial License 1.0.0
+https://polyformproject.org/licenses/noncommercial/1.0.0
+
+The mod's code (src/) is GPL-3.0-or-later. uno.pack also holds pages of the title's Dinka Blista '85
+with the Uno in place of its body: you need your own copy of the title.
